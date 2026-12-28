@@ -2,17 +2,17 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Шина 77 — грузовые и легкогрузовые шины</title>
-  <meta name="description" content="Шины для грузового и легкогрузового транспорта в наличии на складах Московской и Владимирской областей. Самовывоз и доставка.">
+  <title>Шина 77 — каталог шин и грузовых дисков</title>
+  <meta name="description" content="Каталог грузовых и легкогрузовых шин, спецшин и грузовых дисков. Подбор по размеру, доставка и самовывоз.">
   <meta name="keywords" content="шины, грузовые шины, легкогрузовые шины, шины для газели, шины для фургонов, шины 77, кама шины">
-  <meta property="og:title" content="Шина 77 — грузовые и легкогрузовые шины">
-  <meta property="og:description" content="Шины для грузового и легкогрузового транспорта в наличии.">
+  <meta property="og:title" content="Шина 77 — каталог шин и дисков">
+  <meta property="og:description" content="Грузовые шины, спецшины и диски. Подбор по размеру, доставка и самовывоз.">
   <meta property="og:type" content="website">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=yes">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="format-detection" content="telephone=no">
-  <link rel="canonical" href="https://ishina77.ru/">
-  <meta property="og:image" content="https://ishina77.ru/images/logo.svg">
+  <link rel="canonical" href="https://lsdn.online/">
+  <meta property="og:image" content="https://lsdn.online/assets/images/logo-shina77.webp">
   <meta property="og:locale" content="ru_RU">
   <!-- Яндекс.Метрика: раскомментируйте и подставьте номер счётчика вместо XXXXXXXX
   <script type="text/javascript">
@@ -54,7 +54,7 @@
     ]
   }
   </script>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚛</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -1631,6 +1631,87 @@
 
 
 
+  
+    /* Shina 77 catalog */
+    :root { --ink:#191a1c; --accent:#f0bb18; --surface:#fff; --page:#f4f4f2; --muted:#666b70; --line:#e4e5e3; }
+    body { background:var(--page); color:var(--ink); font-family:Arial,Helvetica,sans-serif; }
+    .container { width:min(1320px,calc(100% - 48px)); }
+    header { background:#050505; border-bottom:3px solid var(--accent); position:sticky; top:0; z-index:90; box-shadow:0 6px 20px rgba(0,0,0,.13); }
+    .header-inner { min-height:82px; gap:26px; }
+    .brand-home { display:flex; align-items:center; flex:0 0 auto; width:190px; height:56px; overflow:hidden; background:#000; }
+    .brand-home img { display:block; width:100%; height:100%; object-fit:contain; }
+    .nav { gap:26px; } .nav a { color:#eee; font-weight:700; font-size:13px; } .nav a:hover { color:var(--accent); }
+    .phone-main,.icon-btn { color:#f4f4f4; } .icon-btn svg { stroke:currentColor; } .cart-count { background:var(--accent); color:#161616; }
+    .mobile-menu { top:82px; background:#111; border-bottom:2px solid var(--accent); } .mobile-menu a { color:#f5f5f5; }
+    main { padding-bottom:64px; } #search { padding:24px 0 8px; }
+    .catalog-heading { margin:0 0 20px; } .catalog-heading h1 { font-size:clamp(24px,3vw,38px); line-height:1.13; letter-spacing:-.03em; }
+    .catalog-heading p,.catalog-breadcrumb { color:#73787b; }
+    .filter-panel { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; box-shadow:0 4px 18px rgba(0,0,0,.035); }
+    .filter-select,.brand-search-input { border:1px solid #d5d7d4; background:#fff; color:#25282a; border-radius:7px; min-height:44px; }
+    .filter-label { color:#62676a; font-size:11px; text-transform:uppercase; letter-spacing:.08em; }
+    #catalog,#popular,#services,#locations { padding:30px 0; scroll-margin-top:96px; }
+    .section-header { align-items:end; border-bottom:1px solid #dcddda; padding-bottom:13px; margin-bottom:16px; }
+    .section-title { font-size:clamp(22px,2.4vw,30px); letter-spacing:-.025em; color:#191a1c; }
+    .section-sub { color:#777d80; }
+    .catalog-tiles { grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .catalog-tile { position:relative; height:215px; padding:20px; overflow:hidden; text-align:left; color:#1e2022; background:#fff; border:1px solid #e6e7e5; border-radius:12px; box-shadow:0 5px 16px rgba(0,0,0,.035); transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease; }
+    .catalog-tile:hover { transform:translateY(-3px); border-color:#d4a511; box-shadow:0 10px 24px rgba(0,0,0,.09); }
+    .catalog-tile .category-title { display:block; position:relative; z-index:2; max-width:67%; font-size:20px; line-height:1.18; font-weight:700; }
+    .tile-count { display:block; position:relative; z-index:2; margin-top:8px; color:#72777a; font-size:12px; }
+    .catalog-tile-photo { position:absolute; width:57%; height:78%; object-fit:contain; object-position:right bottom; right:3px; bottom:0; mix-blend-mode:multiply; }
+    #search-results { margin-top:28px; scroll-margin-top:100px; }
+    .product-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .product-card { border:1px solid #e7e8e6; border-radius:11px; background:#fff; padding:12px; box-shadow:0 3px 14px rgba(0,0,0,.035); transition:transform .18s ease,box-shadow .18s ease; }
+    .product-card:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(0,0,0,.09); }
+    .product-img { height:176px; background:#fff; } .product-img img { object-fit:contain; }
+    .product-name { color:#202326; line-height:1.35; min-height:42px; } .product-price { color:#17191a; font-size:18px; font-weight:800; }
+    .btn-buy,.btn-primary { background:var(--accent); color:#191919; border:0; border-radius:6px; font-weight:800; box-shadow:none; }
+    .btn-buy:hover,.btn-primary:hover { background:#ffd33e; color:#111; }
+    #popular { background:#fff; border-radius:20px; margin:18px auto 0; width:min(1368px,calc(100% - 24px)); padding:30px 24px; }
+    #popular .product-card { box-shadow:none; } .services-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+    .services-grid .category-card,.pickup-point { background:#fff; border:1px solid var(--line); border-radius:10px; }
+    .cart-sidebar,.cart-sidebar-footer { background:#fff; } .cart-sidebar-title { color:#1c1d1e; }
+    .sticky-cart { background:#101112; border-color:#373839; } .sticky-cart-info { color:#eee; } .sticky-cart-info b { color:var(--accent); }
+    .toast-mark { width:10px; height:10px; border-radius:50%; background:var(--accent); flex:0 0 auto; margin:5px 13px 0 0; }
+    .scroll-top { background:#1b1c1d; color:#fff; border:1px solid #555; } #brands,.hero,#benefits,#about { display:none !important; }
+    @media (max-width:1050px) { .container { width:min(calc(100% - 32px),920px); } .header-inner { min-height:72px; } .brand-home { width:164px; height:48px; } .nav { gap:15px; } .phone-sub,.city-link { display:none; } .catalog-tiles { grid-template-columns:repeat(2,minmax(0,1fr)); } .product-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media (max-width:700px) {
+      .container { width:calc(100% - 24px); } .header-inner { min-height:64px; gap:10px; } .brand-home { width:138px; height:42px; }
+      .nav,.phone,.messenger-links,.city-link { display:none !important; } .header-right { margin-left:auto; } .header-icons { gap:0; }
+      .header-icons .icon-btn { width:37px; height:40px; } .header-icons .icon-btn:nth-child(2),.header-icons .icon-btn:nth-child(4) { display:none; } .header-icons svg { width:21px; height:21px; }
+      .mobile-menu { top:64px; left:0; right:0; width:auto; border-radius:0 0 12px 12px; padding:12px 18px 18px; }
+      #search { padding:16px 0 2px; } .catalog-heading { margin-bottom:13px; } .catalog-heading h1 { font-size:24px; } .catalog-heading p { font-size:13px; margin-top:6px; }
+      .filter-panel { padding:11px; gap:8px; grid-template-columns:repeat(2,minmax(0,1fr)); border-radius:9px; } .filter-field:first-child,.filter-field:last-child { grid-column:1 / -1; }
+      .filter-label { font-size:10px; margin-bottom:4px; } .filter-select,.brand-search-input { min-height:42px; padding:8px 10px; font-size:13px; }
+      #catalog,#popular,#services,#locations { padding:20px 0; } .section-header { margin-bottom:11px; padding-bottom:10px; } .section-title { font-size:22px; } .section-sub { font-size:11px; }
+      .catalog-tiles { gap:9px; } .catalog-tile { height:154px; padding:12px; border-radius:8px; } .catalog-tile .category-title { max-width:74%; font-size:16px; }
+      .tile-count { font-size:10px; margin-top:5px; } .catalog-tile-photo { width:61%; height:72%; right:0; }
+      #search-results { margin-top:20px; } .product-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+      .product-card { padding:9px; border-radius:8px; } .product-img { height:142px; } .product-name { font-size:12px; min-height:48px; } .product-price { font-size:15px; }
+      .btn-buy { min-height:38px; padding:8px 9px; font-size:11px; } #popular { width:100%; border-radius:16px; padding:19px 12px; margin-top:8px; }
+      #popular .product-grid.carousel { grid-template-columns:repeat(2,minmax(0,1fr)); } .services-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .services-grid .category-card { padding:12px; } .sticky-cart.show { padding:9px 12px calc(9px + env(safe-area-inset-bottom)); }
+      .sticky-cart .btn { padding:10px 13px !important; font-size:12px !important; } .sticky-cart-info { font-size:12px; } .sticky-cart-open { display:none; }
+      .scroll-top { right:15px; bottom:86px; }
+    }
+    @media (max-width:380px) { .brand-home { width:120px; } .header-icons .icon-btn { width:33px; } .catalog-tile { height:140px; padding:9px; } .catalog-tile .category-title { font-size:14px; } }
+
+  
+    html,body { max-width:100%; overflow-x:hidden; }
+    .catalog-heading h1 { width:100%; white-space:normal; overflow-wrap:break-word; }
+    .catalog-tile { min-width:0; }
+    .catalog-tile .category-title { max-width:62%; }
+    .call-fab { background:#202224; color:#f0bb18; box-shadow:0 5px 16px rgba(0,0,0,.2); }
+    @media (max-width:700px) {
+      .container { width:100%; padding-left:12px; padding-right:12px; }
+      .header-right,.header-icons { display:flex !important; flex:0 0 auto; }
+      .header-icons .icon-btn { display:flex; }
+      .catalog-heading h1 { font-size:23px; line-height:1.16; }
+      .catalog-tile .category-title { max-width:63%; font-size:15px; overflow-wrap:anywhere; }
+      .catalog-tile-photo { width:54%; height:70%; }
+      .catalog-tile:nth-child(4) .catalog-tile-photo { width:52%; height:66%; }
+    }
+
   </style>
 <script>
   // Фото товара: если файла images/tire-ID.svg нет, пробуем тот же номер с расширением jpg, jpeg, png, webp.
@@ -1657,18 +1738,8 @@
 <div class="page">
 
   <div class="mobile-menu" id="mobile-menu">
-    <a href="#" class="menu-city" onclick="openCity(event)">Ваш город: <span class="city-name"></span></a>
-    <a href="#catalog" onclick="closeMobileMenu()">Каталог</a>
-    <a href="#popular" onclick="closeMobileMenu()">Популярные товары</a>
-    <a href="#services" onclick="closeMobileMenu()">Услуги</a>
-    <a href="#brands" onclick="closeMobileMenu()">Бренды</a>
-    <a href="#benefits" onclick="closeMobileMenu()">Преимущества</a>
-    <a href="#locations" onclick="closeMobileMenu()">Контакты и самовывоз</a>
-    <div class="menu-contacts">
-      <a href="tel:+74956619177">+7 (495) 661‑91‑77</a>
-      <a href="mailto:zakaz@ishina77.ru">zakaz@ishina77.ru</a>
-      <div style="font-size: 11px; color: var(--muted); margin-top: 4px;">звонок по России бесплатный</div>
-    </div>
+    <a href="#catalog" onclick="closeMobileMenu()">Каталог товаров</a><a href="#catalog" onclick="applyCategoryFilter('discs'); closeMobileMenu()">Диски</a><a href="#services" onclick="closeMobileMenu()">Услуги</a><a href="#locations" onclick="closeMobileMenu()">Контакты и самовывоз</a>
+    <div class="menu-contacts"><a href="tel:+74956619177">+7 (495) 661-91-77</a><a href="mailto:zakaz@ishina77.ru">zakaz@ishina77.ru</a></div>
   </div>
 
   <header>
@@ -1679,19 +1750,9 @@
           <span></span>
           <span></span>
         </button>
-        <div class="logo" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="display:flex;align-items:center;gap:10px;">
-          <div style="display:flex;flex-direction:column;line-height:1.2;">
-            <span style="font-family:var(--font-display);font-weight:800;font-size:22px;letter-spacing:0.05em;color:#fff;text-transform:uppercase;">Шина 77</span>
-            <span class="logo-tagline">Грузовые и легкогрузовые шины</span>
-          </div>
-        </div>
+        <a class="logo brand-home" href="#top" aria-label="Шина 77"><img src="assets/images/logo-shina77.webp" alt="Шина 77"></a>
         <nav class="nav">
-          <a href="#catalog">Каталог</a>
-          <a href="#popular">Популярные товары</a>
-          <a href="#services">Услуги</a>
-          <a href="#brands">Бренды</a>
-          <a href="#benefits">Преимущества</a>
-          <a href="#locations">Контакты</a>
+          <a href="#catalog">Каталог</a><a href="#catalog" onclick="applyCategoryFilter('discs')">Диски</a><a href="#services">Услуги</a><a href="#locations">Контакты</a>
         </nav>
         <div class="header-right">
           <button class="city-link" type="button" onclick="openCity(event)" title="Выбрать город">📍 <span class="city-name"></span></button>
@@ -1734,13 +1795,13 @@
       <div class="container">
         <div class="catalog-heading">
           <div class="catalog-breadcrumb">Главная <span>/</span> Каталог шин</div>
-          <h1>Грузовые и легкогрузовые шины</h1>
-          <p>Подбор шин для коммерческого транспорта по размеру, бренду и наличию</p>
+          <h1>Каталог шин и дисков</h1>
+          <p>Грузовые, легкогрузовые и специальные шины для коммерческого транспорта</p>
         </div>
         <div class="filter-panel">
           <div class="filter-field"><div class="filter-label">Поиск</div><input type="text" id="global-search" class="filter-select" placeholder="Введите название или артикул..." oninput="applyFilter()" style="width:100%;"></div>
           <div class="filter-field"><div class="filter-label">Категория</div><select id="filter-category" class="filter-select" onchange="applyFilter()"><option value="">Все</option><option value="truck">Грузовые шины</option><option value="light">Легкогрузовые шины</option><option value="special">Спецшины</option><option value="discs">Грузовые диски</option></select></div>
-          <div class="filter-field"><div class="filter-label">Ширина</div><select id="filter-width" class="filter-select" onchange="applyFilter()"><option value="">Все</option><option value="315">315</option><option value="385">385</option><option value="295">295</option><option value="11">11</option><option value="205">205</option><option value="185">185</option><option value="8.25">8.25</option><option value="9.00">9.00</option></select></div>
+          <div class="filter-field"><div class="filter-label">Ширина</div><select id="filter-width" class="filter-select" onchange="applyFilter()"><option value="">Все</option><option value="315">315</option><option value="385">385</option><option value="295">295</option><option value="11">11</option><option value="11.75">11.75</option><option value="9">9</option><option value="5.5">5.5</option><option value="205">205</option><option value="185">185</option><option value="8.25">8.25</option><option value="9.00">9.00</option></select></div>
           <div class="filter-field"><div class="filter-label">Диаметр</div><select id="filter-diameter" class="filter-select" onchange="applyFilter()"><option value="">Все</option><option value="22.5">22.5</option><option value="16">16</option><option value="15">15</option><option value="20">20</option><option value="17.5">17.5</option></select></div>
           
           <div class="filter-field">
@@ -1756,14 +1817,7 @@
           <div class="filter-field"><div class="filter-actions"><button class="btn btn-ghost filter-btn" onclick="resetFilter()">Сброс</button></div></div>
         </div>
 
-        <div id="search-results" style="display:none;">
-          <div class="section-header" style="margin-top:0;">
-            <div class="section-title" id="results-title">Результаты поиска</div>
-            <div class="section-sub" id="results-sub"></div>
-          </div>
-          <div class="product-grid" id="results-grid"></div>
-          <div id="products-empty" class="products-empty" style="display:none;">😕 По вашему запросу ничего не найдено — попробуйте изменить параметры фильтра.</div>
-        </div>
+
       </div>
     </section>
 
@@ -1771,43 +1825,12 @@
       <div class="container">
         <div class="section-header"><div class="section-title">Каталог</div><div class="section-sub" style="display:none;">Выберите тип продукции</div></div>
         <div class="categories-grid catalog-tiles">
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('truck')">
-            <span class="category-title">Грузовые<br>шины</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-truck"/></svg>
-          </button>
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('light')">
-            <span class="category-title">Легкогрузовые<br>шины</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-light"/></svg>
-          </button>
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('special')">
-            <span class="category-title">Шины для<br>спецтехники</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-special"/></svg>
-          </button>
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('special','','погрузчик')">
-            <span class="category-title">Шины для<br>погрузчиков</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-lift"/></svg>
-          </button>
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('special','','высокие нагрузки')">
-            <span class="category-title">Крупногабаритные<br>шины</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-big"/></svg>
-          </button>
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('discs','','стальной')">
-            <span class="category-title">Стальные<br>диски</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-steel"/></svg>
-          </button>
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('discs','','легкосплавный')">
-            <span class="category-title">Легкосплавные<br>диски</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-alloy"/></svg>
-          </button>
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('discs','17.5')">
-            <span class="category-title">Диски R17.5</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-r175"/></svg>
-          </button>
-          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('discs','22.5')">
-            <span class="category-title">Диски R22.5</span>
-            <svg class="catalog-tile-image" viewBox="0 0 200 200" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><use href="#ct-sym-r225"/></svg>
-          </button>
+          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('truck')"><span class="category-title">Грузовые шины</span><span class="tile-count">60 моделей</span><img class="catalog-tile-photo" src="assets/images/tires/truck/truck-001.webp" alt="Грузовая шина" loading="lazy"></button>
+          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('light')"><span class="category-title">Легкогрузовые</span><span class="tile-count">9 моделей</span><img class="catalog-tile-photo" src="assets/images/tires/light-truck/light-truck-061.webp" alt="Легкогрузовая шина" loading="lazy"></button>
+          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('special')"><span class="category-title">Шины для спецтехники</span><span class="tile-count">16 моделей</span><img class="catalog-tile-photo" src="assets/images/tires/special/special-070.webp" alt="Шина для спецтехники" loading="lazy"></button>
+          <button class="category-card catalog-tile" type="button" onclick="applyCategoryFilter('discs')"><span class="category-title">Грузовые диски</span><span class="tile-count">4 позиции</span><img class="catalog-tile-photo" src="assets/images/discs/asterro-6-170.webp" alt="Грузовой диск Asterro" loading="lazy"></button>
         </div>
+
       </div>
     </section>
 
@@ -1821,6 +1844,14 @@
       </div>
     </section>
 
+        <div id="search-results" style="display:block;">
+          <div class="section-header" style="margin-top:0;">
+            <div class="section-title" id="results-title">Результаты поиска</div>
+            <div class="section-sub" id="results-sub"></div>
+          </div>
+          <div class="product-grid" id="results-grid"></div>
+          <div id="products-empty" class="products-empty" style="display:none;">😕 По вашему запросу ничего не найдено — попробуйте изменить параметры фильтра.</div>
+        </div>
     <section id="services">
       <div class="container">
         <div class="section-header"><div class="section-title">Услуги</div><div class="section-sub">Где можно получить — в разделе «Контакты и самовывоз»</div></div>
@@ -1828,95 +1859,15 @@
       </div>
     </section>
 
-    <section id="brands">
-      <div class="container">
-        <div class="section-header"><div class="section-title">Популярные бренды</div><div class="section-sub">Нажмите на бренд, чтобы увидеть его товары</div></div>
-        <div class="brands-grid" id="brands-grid"></div>
-      </div>
-    </section>
+    
 
-    <section class="hero">
-      <div class="container">
-        <div class="hero-inner">
-          <div>
-            <div class="eyebrow">
-              <span class="eyebrow-dot"></span>
-              <span>Склады в Московской и Владимирской областях</span>
-            </div>
-            <div style="font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:0.16em; margin-bottom:16px; margin-top:-8px;">Самовывоз и доставка</div>
-            <h2 class="hero-title">
-              Грузовые и<br>
-              легкогрузовые шины<br>
-              <span>в наличии на складах</span><br>
-              Московской и Владимирской областей
-            </h2>
-            <p class="hero-subtitle">
-              Подберём шины под ваш транспорт за 5–7 минут — предложим несколько вариантов по цене и наличию. Самовывоз доступен со складов и из розничного магазина после согласования с менеджером. Офис в Москве предназначен для консультаций и оформления заказов.
-            </p>
-            <div class="hero-cta">
-              <button class="btn btn-primary" onclick="document.getElementById('search').scrollIntoView({behavior:'smooth'})">
-                ✦ Подобрать шины
-              </button>
-              <button class="btn btn-outline" onclick="document.getElementById('catalog').scrollIntoView({behavior:'smooth'})">
-                Открыть каталог
-              </button>
-            </div>
-            <div class="hero-stats">
-              <div class="hero-stat"><div class="hero-stat-num" id="stat-positions">0</div><div class="hero-stat-label">Позиций на складе</div></div>
-              <div class="hero-stat"><div class="hero-stat-num" id="stat-years">0</div><div class="hero-stat-label">Лет на рынке</div></div>
-              <div class="hero-stat"><div class="hero-stat-num" id="stat-clients">0</div><div class="hero-stat-label">Постоянных клиентов</div></div>
-              <div class="hero-stat"><div class="hero-stat-num" id="stat-hours">0</div><div class="hero-stat-label">Отгрузка со склада</div></div>
-            </div>
-          </div>
-          <div>
-            <div class="hero-card">
-              <div class="hero-card-header">
-                <div class="hero-tag-inline">🔥 Спецпредложение</div>
-                <div class="hero-badge"><span class="hero-badge-dot"></span><span>Гарантия до 12 мес.</span></div>
-              </div>
-              <div class="hero-price"><div class="hero-price-main">от 23 900 ₽</div><div class="hero-price-sub">за шину при заказе от 4 шт.</div></div>
-              <div class="hero-note">Уточняйте цены и наличие у менеджера — подберём под ваш пробег и бюджет.</div>
-              
-              <!-- Картинка в герое теперь подгружается из папки images -->
-              <div style="display:flex;align-items:center;justify-content:center;margin:10px auto 10px;width:190px;height:190px;">
-                <img src="assets/images/tires/truck/truck-001.webp" alt="Шина Normaks SUPER STEER" style="width:190px;height:190px;object-fit:contain;filter:drop-shadow(0 10px 30px rgba(0,0,0,0.8));">
-              </div>
-
-              <div class="hero-card-footer"><div style="font-size:11px;color:var(--muted);">Прямые поставки · Сертифицированная продукция</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    
 
 
 
-    <section id="benefits"><div class="container"><div class="section-header"><div class="section-title">Почему выбирают «Шина 77»</div><div class="section-sub">Работаем с автопарками, ИП и частными клиентами</div></div><div class="benefits-grid"><div class="benefit-card"><div class="benefit-icon">📦</div><div class="benefit-title">Прямые поставки</div><div>Работаем с официальными дистрибьюторами и проверенными поставщиками.</div></div><div class="benefit-card"><div class="benefit-icon">🎯</div><div class="benefit-title">Честный подбор</div><div>Подбираем шины под ваш пробег, нагрузки и бюджет — а не под максимальную маржу.</div></div><div class="benefit-card"><div class="benefit-icon">🔧</div><div class="benefit-title">Сервис под ключ</div><div>Доставка, шиномонтаж, хранение, помощь с документами.</div></div></div></div></section>
+    
 
-    <section id="about">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-title">Грузовые и легкогрузовые шины в Москве</div>
-        </div>
-        <div class="about-copy">
-          <p>Мы — команда профессионалов, знающих толк в хороших колесах!</p>
-          <p>В ассортименте нашего магазина представлены шины для любого вида транспорта и спецтехники:</p>
-          <ul>
-            <li>легковые летние и зимние шины;</li>
-            <li>легкогрузовые шины;</li>
-            <li>грузовые ЦМК и комбинированные шины;</li>
-            <li>шины для тракторной и другой сельхозтехники;</li>
-            <li>шины для автопогрузчиков;</li>
-            <li>крупногабаритные шины;</li>
-            <li>диски на автомобили.</li>
-          </ul>
-          <h3>Качество превыше всего!</h3>
-          <p>Выбирая наш магазин, Вы всегда получаете наивысшее качество товара!</p>
-          <p>Все свои товары мы храним на собственном складе, поэтому контролируем фактическое наличие товара в момент Вашего запроса.</p>
-          <p>Мы продаем только новые шины, которые проходят тщательную проверку прежде, чем мы их оставим на складе и предложим к продаже. У нас не продаются б/у или восстановленные после брака шины.</p>
-        </div>
-      </div>
-    </section>
+    
 
     <section id="locations">
       <div class="container">
@@ -2050,7 +2001,7 @@
 <!-- ===== КОРЗИНА ===== -->
 <div class="cart-sidebar" id="cart-sidebar" role="dialog" aria-modal="true" aria-label="Корзина">
   <div class="cart-sidebar-header">
-    <div class="cart-sidebar-title">🛒 Корзина</div>
+    <div class="cart-sidebar-title">Корзина</div>
     <button class="cart-close-btn" onclick="toggleCart()">×</button>
   </div>
   <div class="cart-list" id="cart-list"></div>
@@ -2067,7 +2018,7 @@
 
 <!-- Липкая кнопка корзины для мобильных -->
 <div class="sticky-cart" id="sticky-cart">
-  <button type="button" class="sticky-cart-info" onclick="toggleCart()" aria-label="Открыть корзину">🛒 <b id="sticky-cart-count">0</b> шт. · <b id="sticky-cart-total">0 ₽</b> <span class="sticky-cart-open">Корзина ›</span></button>
+  <button type="button" class="sticky-cart-info" onclick="toggleCart()" aria-label="Открыть корзину">В корзине: <b id="sticky-cart-count">0</b> шт. · <b id="sticky-cart-total">0 ₽</b> <span class="sticky-cart-open">Корзина ›</span></button>
   <button type="button" class="btn btn-primary" style="padding:10px 22px;font-size:13px;" onclick="checkoutCart()">Оформить</button>
 </div>
 
@@ -2125,7 +2076,7 @@
   // Для изображений разрешены только локальные пути сайта.
   function safeLocalAsset(value) {
     var path = String(value || '');
-    return !path ? IMG_PLACEHOLDER : (/^assets\/images\/tires\/(?:truck|light-truck|special)\/[a-zA-Z0-9._-]+\.webp$/.test(path) ? path : IMG_PLACEHOLDER);
+    return !path ? IMG_PLACEHOLDER : (/^assets\/images\/(?:tires\/(?:truck|light-truck|special)\/[a-zA-Z0-9._-]+|discs\/[a-zA-Z0-9._-]+|logo-shina77)\.webp$/.test(path) ? path : IMG_PLACEHOLDER);
   }
 
   // ===== АНАЛИТИКА (Яндекс.Метрика) =====
@@ -2149,13 +2100,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-001.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/super-steer.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/super-steer.html",
+    "photo_source": "https://ishina77.ru/files/31/30/normaks_super_steer_rulevaya.jpg",
     "source_dimensions": [
       176,
       300
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/normaks_super_steer_rulevaya.jpg"
+    ]
   },
   {
     "id": 2,
@@ -2169,13 +2120,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-002.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/smart-steer.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/smart-steer.html",
+    "photo_source": "https://ishina77.ru/files/31/30/normaks_smart_steer_rulevaya.jpg",
     "source_dimensions": [
       157,
       300
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/normaks_smart_steer_rulevaya.jpg"
+    ]
   },
   {
     "id": 3,
@@ -2189,13 +2140,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-003.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd103-2.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd103-2.html",
+    "photo_source": "https://ishina77.ru/files/31/30/2k23.jpg",
     "source_dimensions": [
       464,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/2k23.jpg"
+    ]
   },
   {
     "id": 4,
@@ -2209,13 +2160,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-004.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd102.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd102.html",
+    "photo_source": "https://ishina77.ru/files/31/30/7kx37x800p1nrkp229yxkj8z9nfunmoy.jpg",
     "source_dimensions": [
       387,
       680
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/7kx37x800p1nrkp229yxkj8z9nfunmoy.jpg"
+    ]
   },
   {
     "id": 5,
@@ -2229,13 +2180,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-005.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/heavy-duty.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/heavy-duty.html",
+    "photo_source": "https://ishina77.ru/files/31/30/00011125.jpg",
     "source_dimensions": [
       268,
       425
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/00011125.jpg"
+    ]
   },
   {
     "id": 6,
@@ -2249,13 +2200,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-006.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/hard-rock-otr.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/hard-rock-otr.html",
+    "photo_source": "https://ishina77.ru/files/31/30/ytewxekbnm0vezc6b2u4z17afxj5c8qu_0.jpeg",
     "source_dimensions": [
       579,
       896
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/ytewxekbnm0vezc6b2u4z17afxj5c8qu_0.jpeg"
+    ]
   },
   {
     "id": 7,
@@ -2269,13 +2220,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/hard-rock.html",
     "image_rights": "user confirmed permission; original catalog reuses an identical photo from another model; no image assigned to avoid an incorrect duplicate",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/hard-rock.html",
+    "photo_source": "https://ishina77.ru/files/31/30/ytewxekbnm0vezc6b2u4z17afxj5c8qu.jpeg",
     "source_dimensions": [
       579,
       896
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/ytewxekbnm0vezc6b2u4z17afxj5c8qu.jpeg"
+    ]
   },
   {
     "id": 8,
@@ -2289,13 +2240,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-008.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/multiap-z1.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/multiap-z1.html",
+    "photo_source": "https://ishina77.ru/files/60/60/goodride_multiap_z1_400.jpg",
     "source_dimensions": [
       248,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/60/60/goodride_multiap_z1_400.jpg"
+    ]
   },
   {
     "id": 9,
@@ -2309,13 +2260,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-009.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd202.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd202.html",
+    "photo_source": "https://ishina77.ru/files/31/30/8yw69w461zw94jhwgikfol93k9scswc6.jpg",
     "source_dimensions": [
       236,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/8yw69w461zw94jhwgikfol93k9scswc6.jpg"
+    ]
   },
   {
     "id": 10,
@@ -2329,13 +2280,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-010.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/multiap-t1.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/multiap-t1.html",
+    "photo_source": "https://ishina77.ru/files/60/60/655a41c18e768_Goodride_MultiAP_T1.jpg",
     "source_dimensions": [
       714,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/60/60/655a41c18e768_Goodride_MultiAP_T1.jpg"
+    ]
   },
   {
     "id": 11,
@@ -2349,13 +2300,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-011.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/ar980.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/ar980.html",
+    "photo_source": "https://ishina77.ru/files/72/72/926ixmykmiksxgsmiv8a7h8xlf342j74.jpg",
     "source_dimensions": [
       346,
       500
-    ],
-    "photo_source": "https://ishina77.ru/files/72/72/926ixmykmiksxgsmiv8a7h8xlf342j74.jpg"
+    ]
   },
   {
     "id": 12,
@@ -2369,13 +2320,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-012.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nt106.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nt106.html",
+    "photo_source": "https://ishina77.ru/files/31/30/NT106.jpg",
     "source_dimensions": [
       616,
       938
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/NT106.jpg"
+    ]
   },
   {
     "id": 13,
@@ -2389,13 +2340,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-013.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/icetrac-n2-nd783.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/icetrac-n2-nd783.html",
+    "photo_source": "https://ishina77.ru/files/60/60/goodride_nd783_400.jpg",
     "source_dimensions": [
       250,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/60/60/goodride_nd783_400.jpg"
+    ]
   },
   {
     "id": 14,
@@ -2409,13 +2360,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-014.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr65.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr65.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr65_400.jpg",
     "source_dimensions": [
       213,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr65_400.jpg"
+    ]
   },
   {
     "id": 15,
@@ -2429,13 +2380,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-015.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fdm215.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fdm215.html",
+    "photo_source": "https://ishina77.ru/files/78/78/34f324.jpg",
     "source_dimensions": [
       323,
       456
-    ],
-    "photo_source": "https://ishina77.ru/files/78/78/34f324.jpg"
+    ]
   },
   {
     "id": 16,
@@ -2449,13 +2400,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-016.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tt603.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tt603.html",
+    "photo_source": "https://ishina77.ru/files/72/72/38565_R22_5_HANKONG_TT603_164K_20PR__pritsep__Avtoshina.jpeg",
     "source_dimensions": [
       562,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/72/72/38565_R22_5_HANKONG_TT603_164K_20PR__pritsep__Avtoshina.jpeg"
+    ]
   },
   {
     "id": 17,
@@ -2469,13 +2420,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-017.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd108.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd108.html",
+    "photo_source": "https://ishina77.ru/files/31/30/7f16b616a718efb604691f1292943f72_0.jpg",
     "source_dimensions": [
       408,
       700
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/7f16b616a718efb604691f1292943f72_0.jpg"
+    ]
   },
   {
     "id": 18,
@@ -2489,13 +2440,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-018.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/ad153.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/ad153.html",
+    "photo_source": "https://ishina77.ru/files/60/60/goodride_ad153_400.jpg",
     "source_dimensions": [
       207,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/60/60/goodride_ad153_400.jpg"
+    ]
   },
   {
     "id": 19,
@@ -2509,13 +2460,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-019.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr55.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr55.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr55_400.jpg",
     "source_dimensions": [
       210,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr55_400.jpg"
+    ]
   },
   {
     "id": 20,
@@ -2529,13 +2480,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-020.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/regiodrive-01.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/regiodrive-01.html",
+    "photo_source": "https://ishina77.ru/files/78/78/g3q7sxxz4dmsmrcjb87gsn1t228a7zmj.jpg",
     "source_dimensions": [
       422,
       546
-    ],
-    "photo_source": "https://ishina77.ru/files/78/78/g3q7sxxz4dmsmrcjb87gsn1t228a7zmj.jpg"
+    ]
   },
   {
     "id": 21,
@@ -2549,13 +2500,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-021.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tx331.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tx331.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_TX331_156150L_20PR__zad__Avtoshina.jpeg",
     "source_dimensions": [
       562,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_TX331_156150L_20PR__zad__Avtoshina.jpeg"
+    ]
   },
   {
     "id": 22,
@@ -2569,13 +2520,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd918.html",
     "image_rights": "user confirmed permission; original catalog reuses an identical photo from another model; no image assigned to avoid an incorrect duplicate",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd918.html",
+    "photo_source": "https://ishina77.ru/files/31/30/7f16b616a718efb604691f1292943f72.jpg",
     "source_dimensions": [
       408,
       700
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/7f16b616a718efb604691f1292943f72.jpg"
+    ]
   },
   {
     "id": 23,
@@ -2589,13 +2540,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-023.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-t2.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-t2.html",
+    "photo_source": "https://ishina77.ru/files/59/59/simpeco_praktik_t2_400.jpg",
     "source_dimensions": [
       251,
       399
-    ],
-    "photo_source": "https://ishina77.ru/files/59/59/simpeco_praktik_t2_400.jpg"
+    ]
   },
   {
     "id": 24,
@@ -2609,13 +2560,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-024.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr1.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr1.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr1_400.jpg",
     "source_dimensions": [
       248,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr1_400.jpg"
+    ]
   },
   {
     "id": 25,
@@ -2629,13 +2580,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-025.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/far602.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/far602.html",
+    "photo_source": "https://ishina77.ru/files/78/78/fortune__far602_400.jpg",
     "source_dimensions": [
       295,
       425
-    ],
-    "photo_source": "https://ishina77.ru/files/78/78/fortune__far602_400.jpg"
+    ]
   },
   {
     "id": 26,
@@ -2649,13 +2600,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-026.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/lx908.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/lx908.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_LX908_156150L_20PR__zad__Avtoshina.jpeg",
     "source_dimensions": [
       562,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_LX908_156150L_20PR__zad__Avtoshina.jpeg"
+    ]
   },
   {
     "id": 27,
@@ -2669,13 +2620,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-027.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-mix-a.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-mix-a.html",
+    "photo_source": "https://ishina77.ru/files/26/25/253523ktsu.jpg",
     "source_dimensions": [
       280,
       421
-    ],
-    "photo_source": "https://ishina77.ru/files/26/25/253523ktsu.jpg"
+    ]
   },
   {
     "id": 28,
@@ -2689,13 +2640,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-028.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/cm986.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/cm986.html",
+    "photo_source": "https://ishina77.ru/files/60/60/Grzovaya_shina_Goodride_CM986.jpg",
     "source_dimensions": [
       325,
       550
-    ],
-    "photo_source": "https://ishina77.ru/files/60/60/Grzovaya_shina_Goodride_CM986.jpg"
+    ]
   },
   {
     "id": 29,
@@ -2709,13 +2660,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-029.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nt022.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nt022.html",
+    "photo_source": "https://ishina77.ru/files/31/30/0740740740.jpg",
     "source_dimensions": [
       164,
       312
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/0740740740.jpg"
+    ]
   },
   {
     "id": 30,
@@ -2729,13 +2680,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-030.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/adm207.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/adm207.html",
+    "photo_source": "https://ishina77.ru/files/77/77/austone_adm207_400.jpg",
     "source_dimensions": [
       277,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/77/77/austone_adm207_400.jpg"
+    ]
   },
   {
     "id": 31,
@@ -2749,13 +2700,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-031.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bdo89.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bdo89.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bdo89_500.jpg",
     "source_dimensions": [
       263,
       500
-    ],
-    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bdo89_500.jpg"
+    ]
   },
   {
     "id": 32,
@@ -2769,13 +2720,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-032.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/far611.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/far611.html",
+    "photo_source": "https://ishina77.ru/files/78/78/qh47ydamgg7a29fz61wvj680z05ja1mr.jpg",
     "source_dimensions": [
       464,
       582
-    ],
-    "photo_source": "https://ishina77.ru/files/78/78/qh47ydamgg7a29fz61wvj680z05ja1mr.jpg"
+    ]
   },
   {
     "id": 33,
@@ -2789,13 +2740,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-033.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tmd30.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tmd30.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_TMD30_154150_M_20PR_rul__Avtoshina.jpeg",
     "source_dimensions": [
       562,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_TMD30_154150_M_20PR_rul__Avtoshina.jpeg"
+    ]
   },
   {
     "id": 34,
@@ -2809,13 +2760,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-034.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/kpatos/ktr59.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kpatos/ktr59.html",
+    "photo_source": "https://ishina77.ru/files/68/68/q3.jpg",
     "source_dimensions": [
       294,
       423
-    ],
-    "photo_source": "https://ishina77.ru/files/68/68/q3.jpg"
+    ]
   },
   {
     "id": 35,
@@ -2829,13 +2780,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-035.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-c.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-c.html",
+    "photo_source": "https://ishina77.ru/files/59/59/32423.jpg",
     "source_dimensions": [
       334,
       526
-    ],
-    "photo_source": "https://ishina77.ru/files/59/59/32423.jpg"
+    ]
   },
   {
     "id": 36,
@@ -2849,13 +2800,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-036.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-or-a.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-or-a.html",
+    "photo_source": "https://ishina77.ru/files/26/25/121231234.jpg",
     "source_dimensions": [
       270,
       423
-    ],
-    "photo_source": "https://ishina77.ru/files/26/25/121231234.jpg"
+    ]
   },
   {
     "id": 37,
@@ -2869,13 +2820,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-037.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/cr960a.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/cr960a.html",
+    "photo_source": "https://ishina77.ru/files/60/60/23r.jpg",
     "source_dimensions": [
       290,
       420
-    ],
-    "photo_source": "https://ishina77.ru/files/60/60/23r.jpg"
+    ]
   },
   {
     "id": 38,
@@ -2889,13 +2840,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-038.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/tf907.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/tf907.html",
+    "photo_source": "https://ishina77.ru/files/31/30/normaks_tf907_rulevaya.jpg",
     "source_dimensions": [
       173,
       300
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/normaks_tf907_rulevaya.jpg"
+    ]
   },
   {
     "id": 39,
@@ -2909,13 +2860,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-039.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bdr78.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bdr78.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bdr78_400.jpg",
     "source_dimensions": [
       222,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bdr78_400.jpg"
+    ]
   },
   {
     "id": 40,
@@ -2929,13 +2880,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-040.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fth135.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fth135.html",
+    "photo_source": "https://ishina77.ru/files/78/78/235fs.jpg",
     "source_dimensions": [
       327,
       435
-    ],
-    "photo_source": "https://ishina77.ru/files/78/78/235fs.jpg"
+    ]
   },
   {
     "id": 41,
@@ -2949,13 +2900,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-041.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/ath135.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/ath135.html",
+    "photo_source": "https://ishina77.ru/files/77/77/Gruzovaya_shina_Austone_ATH135.jpg",
     "source_dimensions": [
       326,
       430
-    ],
-    "photo_source": "https://ishina77.ru/files/77/77/Gruzovaya_shina_Austone_ATH135.jpg"
+    ]
   },
   {
     "id": 42,
@@ -2969,13 +2920,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-042.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-reg-s.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-reg-s.html",
+    "photo_source": "https://ishina77.ru/files/26/25/hlkgjythrt.jpg",
     "source_dimensions": [
       270,
       423
-    ],
-    "photo_source": "https://ishina77.ru/files/26/25/hlkgjythrt.jpg"
+    ]
   },
   {
     "id": 43,
@@ -2989,13 +2940,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-043.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/lt628.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/lt628.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_LT628_154150_M_20PR__rul___Avtoshina.jpeg",
     "source_dimensions": [
       562,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_LT628_154150_M_20PR__rul___Avtoshina.jpeg"
+    ]
   },
   {
     "id": 44,
@@ -3009,13 +2960,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-044.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/aeolus/neo-allroads-t2.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/aeolus/neo-allroads-t2.html",
+    "photo_source": "https://ishina77.ru/files/58/58/AEOLUS_NeoAllroadsT2.jpg",
     "source_dimensions": [
       320,
       500
-    ],
-    "photo_source": "https://ishina77.ru/files/58/58/AEOLUS_NeoAllroadsT2.jpg"
+    ]
   },
   {
     "id": 45,
@@ -3029,13 +2980,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-045.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/kpatos/ktl02.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kpatos/ktl02.html",
+    "photo_source": "https://ishina77.ru/files/68/68/2346.jpg",
     "source_dimensions": [
       274,
       433
-    ],
-    "photo_source": "https://ishina77.ru/files/68/68/2346.jpg"
+    ]
   },
   {
     "id": 46,
@@ -3049,13 +3000,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-046.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/md777.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/md777.html",
+    "photo_source": "https://ishina77.ru/files/60/60/21312123.jpg",
     "source_dimensions": [
       343,
       523
-    ],
-    "photo_source": "https://ishina77.ru/files/60/60/21312123.jpg"
+    ]
   },
   {
     "id": 47,
@@ -3069,13 +3020,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-047.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-t1.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-t1.html",
+    "photo_source": "https://ishina77.ru/files/59/59/Praktik_T1_777.jpg",
     "source_dimensions": [
       698,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/59/59/Praktik_T1_777.jpg"
+    ]
   },
   {
     "id": 48,
@@ -3089,13 +3040,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-048.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/firemax/fm07.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/firemax/fm07.html",
+    "photo_source": "https://ishina77.ru/files/53/54/1fc5brh5xwknk7c9jmkmjfglunj2mvo5.jpg",
     "source_dimensions": [
       358,
       528
-    ],
-    "photo_source": "https://ishina77.ru/files/53/54/1fc5brh5xwknk7c9jmkmjfglunj2mvo5.jpg"
+    ]
   },
   {
     "id": 49,
@@ -3109,13 +3060,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-049.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/tyrex/all-steel-ya-467.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/tyrex/all-steel-ya-467.html",
+    "photo_source": "https://ishina77.ru/files/38/37/52.jpg",
     "source_dimensions": [
       186,
       325
-    ],
-    "photo_source": "https://ishina77.ru/files/38/37/52.jpg"
+    ]
   },
   {
     "id": 50,
@@ -3129,13 +3080,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-050.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd768.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd768.html",
+    "photo_source": "https://ishina77.ru/files/31/30/3rf.jpg",
     "source_dimensions": [
       212,
       312
-    ],
-    "photo_source": "https://ishina77.ru/files/31/30/3rf.jpg"
+    ]
   },
   {
     "id": 51,
@@ -3149,13 +3100,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-051.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/chaoyang/cr976a-3.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/chaoyang/cr976a-3.html",
+    "photo_source": "https://ishina77.ru/files/84/84/chaoyang_cr976a_400.jpg",
     "source_dimensions": [
       217,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/84/84/chaoyang_cr976a_400.jpg"
+    ]
   },
   {
     "id": 52,
@@ -3169,13 +3120,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-052.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/tornado/gl267d-2.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/tornado/gl267d-2.html",
+    "photo_source": "https://ishina77.ru/files/82/82/tornado_gl267d_400.jpg",
     "source_dimensions": [
       247,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/82/82/tornado_gl267d_400.jpg"
+    ]
   },
   {
     "id": 53,
@@ -3189,13 +3140,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-053.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/linglong/ktd300-2.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/linglong/ktd300-2.html",
+    "photo_source": "https://ishina77.ru/files/81/81/linglong_ktd300_400.jpg",
     "source_dimensions": [
       264,
       400
-    ],
-    "photo_source": "https://ishina77.ru/files/81/81/linglong_ktd300_400.jpg"
+    ]
   },
   {
     "id": 54,
@@ -3209,13 +3160,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-054.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bar26.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bar26.html",
+    "photo_source": "https://ishina77.ru/files/80/80/3444.jpg",
     "source_dimensions": [
       610,
       959
-    ],
-    "photo_source": "https://ishina77.ru/files/80/80/3444.jpg"
+    ]
   },
   {
     "id": 55,
@@ -3229,13 +3180,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-055.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/hankook/smart-flex-ah51.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankook/smart-flex-ah51.html",
+    "photo_source": "https://ishina77.ru/files/75/75/684025566418d_Hankook_Smart_Flex_AH51.jpg",
     "source_dimensions": [
       714,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/75/75/684025566418d_Hankook_Smart_Flex_AH51.jpg"
+    ]
   },
   {
     "id": 56,
@@ -3249,13 +3200,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-056.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fdr606.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fdr606.html",
+    "photo_source": "https://ishina77.ru/files/78/78/234235.jpg",
     "source_dimensions": [
       403,
       528
-    ],
-    "photo_source": "https://ishina77.ru/files/78/78/234235.jpg"
+    ]
   },
   {
     "id": 57,
@@ -3269,13 +3220,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-057.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/aar603.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/aar603.html",
+    "photo_source": "https://ishina77.ru/files/77/77/Gruzovaya_shina_Austone_AAR603.jpg",
     "source_dimensions": [
       359,
       500
-    ],
-    "photo_source": "https://ishina77.ru/files/77/77/Gruzovaya_shina_Austone_AAR603.jpg"
+    ]
   },
   {
     "id": 58,
@@ -3289,13 +3240,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-058.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/xcent/el969.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/xcent/el969.html",
+    "photo_source": "https://ishina77.ru/files/71/71/22353.jpg",
     "source_dimensions": [
       367,
       500
-    ],
-    "photo_source": "https://ishina77.ru/files/71/71/22353.jpg"
+    ]
   },
   {
     "id": 59,
@@ -3309,13 +3260,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-059.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/t931.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/t931.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31570_R22_5_HANKONG_T931_152148M_16PR__zad__Avtoshina.jpeg",
     "source_dimensions": [
       562,
       1000
-    ],
-    "photo_source": "https://ishina77.ru/files/72/72/31570_R22_5_HANKONG_T931_152148M_16PR__zad__Avtoshina.jpeg"
+    ]
   },
   {
     "id": 60,
@@ -3329,13 +3280,13 @@
     "brand": "Грузовые",
     "stock": "order",
     "img": "assets/images/tires/truck/truck-060.webp",
-    "source": "https://ishina77.ru/catalog/gruzovye-shiny/copartner/cp585.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/copartner/cp585.html",
+    "photo_source": "https://ishina77.ru/files/69/69/3fhfom7ytuqx5prjb273zhwspywbyfsq.jpg",
     "source_dimensions": [
       419,
       646
-    ],
-    "photo_source": "https://ishina77.ru/files/69/69/3fhfom7ytuqx5prjb273zhwspywbyfsq.jpg"
+    ]
   },
   {
     "id": 61,
@@ -3349,13 +3300,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-061.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/westlake/sl315.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/westlake/sl315.html",
+    "photo_source": "https://ishina77.ru/files/63/63/evefg.jpg",
     "source_dimensions": [
       369,
       524
-    ],
-    "photo_source": "https://ishina77.ru/files/63/63/evefg.jpg"
+    ]
   },
   {
     "id": 62,
@@ -3369,13 +3320,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-062.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/mirage/mr-w300.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/mirage/mr-w300.html",
+    "photo_source": "https://ishina77.ru/files/67/67/232332423.jpg",
     "source_dimensions": [
       276,
       432
-    ],
-    "photo_source": "https://ishina77.ru/files/67/67/232332423.jpg"
+    ]
   },
   {
     "id": 63,
@@ -3389,13 +3340,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-063.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/mirage/mr-w600.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/mirage/mr-w600.html",
+    "photo_source": "https://ishina77.ru/files/67/67/2345y554.jpg",
     "source_dimensions": [
       249,
       411
-    ],
-    "photo_source": "https://ishina77.ru/files/67/67/2345y554.jpg"
+    ]
   },
   {
     "id": 64,
@@ -3409,13 +3360,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-064.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/satoya/cargo-s.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/satoya/cargo-s.html",
+    "photo_source": "https://ishina77.ru/files/66/66/741717.jpg",
     "source_dimensions": [
       300,
       415
-    ],
-    "photo_source": "https://ishina77.ru/files/66/66/741717.jpg"
+    ]
   },
   {
     "id": 65,
@@ -3429,13 +3380,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-065.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/landsail/snow-star.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/landsail/snow-star.html",
+    "photo_source": "https://ishina77.ru/files/64/64/3234223.jpg",
     "source_dimensions": [
       381,
       527
-    ],
-    "photo_source": "https://ishina77.ru/files/64/64/3234223.jpg"
+    ]
   },
   {
     "id": 66,
@@ -3449,13 +3400,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-066.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/westlake/sw606.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/westlake/sw606.html",
+    "photo_source": "https://ishina77.ru/files/63/63/999988.jpg",
     "source_dimensions": [
       341,
       495
-    ],
-    "photo_source": "https://ishina77.ru/files/63/63/999988.jpg"
+    ]
   },
   {
     "id": 67,
@@ -3469,13 +3420,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-067.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/triangle/tr646.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/triangle/tr646.html",
+    "photo_source": "https://ishina77.ru/files/62/62/45555555.jpg",
     "source_dimensions": [
       253,
       394
-    ],
-    "photo_source": "https://ishina77.ru/files/62/62/45555555.jpg"
+    ]
   },
   {
     "id": 68,
@@ -3489,13 +3440,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-068.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/cordiant/business-ca-2.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/cordiant/business-ca-2.html",
+    "photo_source": "https://ishina77.ru/files/61/61/4141.jpg",
     "source_dimensions": [
       482,
       756
-    ],
-    "photo_source": "https://ishina77.ru/files/61/61/4141.jpg"
+    ]
   },
   {
     "id": 69,
@@ -3509,13 +3460,13 @@
     "brand": "Легкогрузовые",
     "stock": "order",
     "img": "assets/images/tires/light-truck/light-truck-069.webp",
-    "source": "https://ishina77.ru/catalog/legkogruzovye-shiny/kama/nk-131.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/kama/nk-131.html",
+    "photo_source": "https://ishina77.ru/files/50/51/1696347_v01_b.jpg",
     "source_dimensions": [
       677,
       900
-    ],
-    "photo_source": "https://ishina77.ru/files/50/51/1696347_v01_b.jpg"
+    ]
   },
   {
     "id": 70,
@@ -3529,13 +3480,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-070.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/ya-275-a.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/ya-275-a.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__275__cam1.png",
     "source_dimensions": [
       468,
       704
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/__275__cam1.png"
+    ]
   },
   {
     "id": 71,
@@ -3549,13 +3500,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-071.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/fd-14a.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/fd-14a.html",
+    "photo_source": "https://ishina77.ru/files/43/42/___14__cam1.png",
     "source_dimensions": [
       538,
       682
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/___14__cam1.png"
+    ]
   },
   {
     "id": 72,
@@ -3569,13 +3520,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-072.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/f-65.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/f-65.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__65_eam1.png",
     "source_dimensions": [
       522,
       682
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/__65_eam1.png"
+    ]
   },
   {
     "id": 73,
@@ -3589,13 +3540,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-073.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/f-35.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/f-35.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__35_cam1.png",
     "source_dimensions": [
       504,
       692
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/__35_cam1.png"
+    ]
   },
   {
     "id": 74,
@@ -3609,13 +3560,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-074.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/f-2a.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/f-2a.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__2__cam1.png",
     "source_dimensions": [
       504,
       694
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/__2__cam1.png"
+    ]
   },
   {
     "id": 75,
@@ -3629,13 +3580,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-075.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/nkf-8.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/nkf-8.html",
+    "photo_source": "https://ishina77.ru/files/43/42/____8_cam1.png",
     "source_dimensions": [
       488,
       712
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/____8_cam1.png"
+    ]
   },
   {
     "id": 76,
@@ -3649,13 +3600,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-076.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/l-225-1.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/l-225-1.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__225_1_cam1.png",
     "source_dimensions": [
       472,
       686
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/__225_1_cam1.png"
+    ]
   },
   {
     "id": 77,
@@ -3669,13 +3620,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-077.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/l-163.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/l-163.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__163_cam1.png",
     "source_dimensions": [
       508,
       690
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/__163_cam1.png"
+    ]
   },
   {
     "id": 78,
@@ -3689,13 +3640,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-078.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/kf-97-1.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/kf-97-1.html",
+    "photo_source": "https://ishina77.ru/files/43/42/___97_1_eam1.png",
     "source_dimensions": [
       518,
       690
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/___97_1_eam1.png"
+    ]
   },
   {
     "id": 79,
@@ -3709,13 +3660,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-079.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/karat.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/karat.html",
+    "photo_source": "https://ishina77.ru/files/43/42/______cam1.png",
     "source_dimensions": [
       522,
       708
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/______cam1.png"
+    ]
   },
   {
     "id": 80,
@@ -3729,13 +3680,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-080.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/422.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/422.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_AMA_422_cam1.png",
     "source_dimensions": [
       508,
       742
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/_AMA_422_cam1.png"
+    ]
   },
   {
     "id": 81,
@@ -3749,13 +3700,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-081.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/421.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/421.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_____421_cam1.png",
     "source_dimensions": [
       496,
       698
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/_____421_cam1.png"
+    ]
   },
   {
     "id": 82,
@@ -3769,13 +3720,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-082.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/406.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/406.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_AMA_406_cam1.png",
     "source_dimensions": [
       506,
       692
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/_AMA_406_cam1.png"
+    ]
   },
   {
     "id": 83,
@@ -3789,13 +3740,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-083.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/405.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/405.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_____405_cam1.png",
     "source_dimensions": [
       480,
       682
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/_____405_cam1.png"
+    ]
   },
   {
     "id": 84,
@@ -3809,13 +3760,13 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-084.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/404.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/404.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_AMA_404_cam1.png",
     "source_dimensions": [
       502,
       690
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/_AMA_404_cam1.png"
+    ]
   },
   {
     "id": 85,
@@ -3829,65 +3780,79 @@
     "brand": "Спецшины",
     "stock": "order",
     "img": "assets/images/tires/special/special-085.webp",
-    "source": "https://ishina77.ru/catalog/spetsshiny/kama/v-103.html",
     "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/v-103.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__103_cam1.png",
     "source_dimensions": [
       484,
       686
-    ],
-    "photo_source": "https://ishina77.ru/files/43/42/__103_cam1.png"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Грузовой диск Normaks 10/335 ET175",
+    "desc": "Грузовой диск",
+    "price_old": null,
+    "price_new": "Цена по запросу",
+    "cat": "discs",
+    "width": "9",
+    "diam": "22.5",
+    "brand": "Normaks",
+    "stock": "unknown",
+    "img": "assets/images/discs/normaks-10-335.webp",
+    "size": "9/R22.5",
+    "details": "ET175",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335-et175.html"
+  },
+  {
+    "id": 87,
+    "name": "Грузовой диск Normaks 10/335/281 ET120",
+    "desc": "Грузовой диск",
+    "price_old": null,
+    "price_new": "Цена по запросу",
+    "cat": "discs",
+    "width": "11.75",
+    "diam": "22.5",
+    "brand": "Normaks",
+    "stock": "unknown",
+    "img": "assets/images/discs/normaks-10-335.webp",
+    "size": "11.75/R22.5",
+    "details": "ET120",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335281-et120.html"
+  },
+  {
+    "id": 88,
+    "name": "Грузовой диск Asterro 6/170 ET106 d-130",
+    "desc": "Грузовой диск",
+    "price_old": null,
+    "price_new": "4 200",
+    "cat": "discs",
+    "width": "5.5",
+    "diam": "16",
+    "brand": "Asterro",
+    "stock": "unknown",
+    "img": "assets/images/discs/asterro-6-170.webp",
+    "size": "5.5/R16",
+    "details": "ET106 · d-130",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-diski/asterro/6170-et106-d-130.html"
+  },
+  {
+    "id": 89,
+    "name": "Грузовой диск Normaks 10/335/281 ET0",
+    "desc": "Грузовой диск",
+    "price_old": null,
+    "price_new": "Цена по запросу",
+    "cat": "discs",
+    "width": "11.75",
+    "diam": "22.5",
+    "brand": "Normaks",
+    "stock": "unknown",
+    "img": "assets/images/discs/normaks-10-335.webp",
+    "size": "11.75/R22.5",
+    "details": "ET0",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335281-et0.html"
   }
 ];
-
-  // ===== ДАННЫЕ СКЛАДОВ / ТОЧЕК САМОВЫВОЗА =====
-  var locationsData = [
-    {
-      name: 'Основной склад',
-      address: 'Московская обл., Раменский р-н, с. Ганусово, промзона стр. 1',
-      phoneDisplay: '+7 (916) 369-31-37',
-      phoneHref: '+79163693137',
-      services: 'Продажа грузовых, сельхоз шин, шиномонтаж грузовой',
-      note: { text: '❗ Для оптовых заказов предварительно звоните', type: 'warn' },
-      lat: 55.47, lon: 38.30
-    },
-    {
-      name: 'Склад (Дмитровский округ)',
-      address: 'Московская обл., Дмитровский м.о., д. Старо, вл. 71с1',
-      phoneDisplay: '+7 (916) 758-01-50',
-      phoneHref: '+79167580150',
-      services: 'Продажа легковых, грузовых, сельхоз шин, шиномонтаж легковой и грузовой, ремонт дисков',
-      note: { text: '❗ Для оптовых заказов предварительно звоните', type: 'warn' },
-      lat: 56.28, lon: 37.54
-    },
-    {
-      name: 'Склад (Кольчугино)',
-      address: 'Владимирская обл., г. Кольчугино, ул. Колхозная, д. 99а',
-      phoneDisplay: '+7 (920) 920-49-33',
-      phoneHref: '+79209204933',
-      services: 'Продажа легковых, грузовых, сельхоз шин, шиномонтаж легковой и грузовой, ремонт дисков, автомойка',
-      note: { text: '❗ Для оптовых заказов предварительно звоните', type: 'warn' },
-      lat: 56.317, lon: 39.383
-    },
-    {
-      name: 'Розничный магазин',
-      address: 'Московская обл., г. Коломна, с. Амерево, автодорога М-5 Урал, тер. 1',
-      phoneDisplay: '+7 (916) 052-36-34',
-      phoneHref: '+79160523634',
-      services: 'Розничная продажа шин',
-      note: { text: '✅ Можно приехать и купить в розницу', type: 'ok' },
-      lat: 55.09, lon: 38.85
-    },
-    {
-      name: 'Офис Шина 77',
-      kind: 'office',
-      address: 'Москва, Варшавское шоссе, 42',
-      phoneDisplay: '+7 (495) 661-91-77',
-      phoneHref: '+74956619177',
-      services: 'Офис компании: консультации, оформление заказов, работа с оптовыми клиентами',
-      note: { text: 'ℹ️ Это офис компании, а не склад и не пункт самовывоза. Здесь можно получить консультацию и оформить заказ. Перед визитом уточните у менеджера удобное время.', type: 'ok' },
-      lat: 55.676, lon: 37.623
-    }
-  ];
 
   // ===== ФУНКЦИОНАЛ САЙТА =====
 
@@ -3963,9 +3928,10 @@
 
     data.forEach(function(p) {
       var isFav = favorites.indexOf(p.id) !== -1;
-      var priceHtml = p.price_old
+      var hasPrice = priceOf(p) > 0;
+      var priceHtml = p.price_old && hasPrice
         ? '<span class="old-price">' + escapeHtml(p.price_old) + ' ₽</span> <span class="new-price">' + escapeHtml(p.price_new) + ' ₽</span>'
-        : escapeHtml(p.price_new) + ' ₽';
+        : hasPrice ? escapeHtml(p.price_new) + ' ₽' : 'Цена по запросу';
 
       var card = document.createElement('article');
       card.className = 'product-card';
@@ -3978,7 +3944,7 @@
         </div>
         <div class="product-name product-link" onclick="openProductCard(${p.id})">${escapeHtml(p.name)}</div>
         <div class="product-price">${priceHtml}</div>
-        <button class="btn btn-buy" onclick="event.stopPropagation(); addToCart(${p.id}, 1)">Купить</button>
+        <button class="btn btn-buy" onclick="event.stopPropagation(); ${hasPrice ? 'addToCart(' + p.id + ', 1)' : 'openModal(p.name, p.size + \' · \' + p.details)'}">${hasPrice ? 'Купить' : 'Уточнить цену'}</button>
       `;
       grid.appendChild(card);
     });
@@ -3999,7 +3965,7 @@
 
     if (!anyActive) {
       box.style.display = 'block';
-      document.getElementById('results-title').textContent = 'Каталог шин';
+      document.getElementById('results-title').textContent = 'Весь ассортимент';
       document.getElementById('results-sub').textContent = 'Найдено позиций: ' + products.length;
       renderTable(products, 'results-grid');
       return;
@@ -4088,7 +4054,7 @@
     entry.qty += qtyAdded;
     var qtyText = entry.qty > 1 ? ' — ' + entry.qty + ' шт.' : '';
     entry.el.innerHTML = `
-      <div class="toast-icon">🛒</div>
+      <span class="toast-mark" aria-hidden="true"></span>
       <div class="toast-text"><strong>${escapeHtml(name)}</strong> добавлено в корзину${qtyText}</div>
       <button class="toast-close" onclick="dismissCartToast(this)">✕</button>
     `;
@@ -4590,60 +4556,21 @@
   function openProductCard(id) {
     var p = products.find(function(item) { return item.id === id; });
     if (!p) return;
-
     document.getElementById('modal-form-wrap').style.display = 'none';
     document.getElementById('modal-success').style.display = 'none';
     var wrap = document.getElementById('modal-card-wrap');
     wrap.style.display = 'block';
     var img = safeLocalAsset(p.img);
-    
     var isPromo = promoIds.indexOf(p.id) !== -1;
-    var badgeHtml = isPromo ? '<div class="modal-badge">Акция</div>' : '';
-    
-    // Парсим цену (убираем пробелы, чтобы посчитать)
-    var priceNum = parseInt(p.price_new.replace(/\s/g, ''));
-    
-    var priceHtml = p.price_old ? `<div class="modal-old-price">${escapeHtml(p.price_old)} ₽</div><div class="modal-new-price">${escapeHtml(p.price_new)} ₽</div>` : `<div class="modal-new-price">${escapeHtml(p.price_new)} ₽</div>`;
-    
-    var stockHtml = p.stock === 'stock' ? '<span style="color:#22c55e; font-size:12px;">● В наличии</span>' : '<span style="color:#f87171; font-size:12px;" title="Срок поставки 3–5 дней">● Под заказ · 3–5 дней</span>';
-
-    wrap.innerHTML = `
-      <div class="modal-card-layout">
-        <div class="modal-image-wrap">
-          ${badgeHtml}
-          <img src="${escapeHtml(img)}" alt="${escapeHtml(p.name)}" loading="lazy" onerror="imgErr(this)">
-        </div>
-        <div class="modal-info-wrap">
-          <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-            <div class="modal-title">${escapeHtml(p.name)}</div>
-            <div>${stockHtml}</div>
-          </div>
-          <div class="modal-specs">
-            Производитель: <span>${escapeHtml(p.brand)}</span><br>
-            Назначение: <span>${escapeHtml(p.desc)}</span><br>
-            Типоразмер: <span>${escapeHtml(p.width)}/${escapeHtml(p.diam)}</span>
-          </div>
-          <div class="modal-price-block">
-            ${priceHtml}
-            <div id="modal-total-price" style="font-size: 14px; color: #9ca3af; margin-top: 4px; border-top: 1px solid rgba(31,41,55,0.5); padding-top: 6px;">
-              Общая сумма: <span style="color: #facc15; font-weight: 700;">${priceNum.toLocaleString('ru')} ₽</span>
-            </div>
-          </div>
-          <div class="modal-actions">
-            <div class="qty-control">
-              <button class="qty-btn" onclick="changeQty(-1, ${priceNum})">−</button>
-              <input type="text" class="qty-input" id="qty-input" value="1" readonly>
-              <button class="qty-btn" onclick="changeQty(1, ${priceNum})">+</button>
-            </div>
-            <button class="btn btn-primary modal-buy-btn" onclick="addToCartFromModal(${p.id})">Купить</button>
-          </div>
-          <div class="modal-delivery-note">
-            Доставим в ваш регион. Звоните: <span>+7 (495) 661-91-77</span>!
-          </div>
-        </div>
-      </div>
-    `;
-    
+    var badgeHtml = isPromo ? '<div class="modal-badge">\u0410\u043a\u0446\u0438\u044f</div>' : '';
+    var priceNum = priceOf(p);
+    var priceHtml = priceNum ? (p.price_old ? '<div class="modal-old-price">' + escapeHtml(p.price_old) + ' ₽</div><div class="modal-new-price">' + escapeHtml(p.price_new) + ' ₽</div>' : '<div class="modal-new-price">' + escapeHtml(p.price_new) + ' ₽</div>') : '<div class="modal-new-price">' + escapeHtml(p.price_new) + '</div>';
+    var stockHtml = p.stock === 'stock' ? '<span style="color:#18824b;font-size:12px">● \u0412 \u043d\u0430\u043b\u0438\u0447\u0438\u0438</span>' : (p.stock === 'unknown' ? '<span style="color:#777;font-size:12px">\u041d\u0430\u043b\u0438\u0447\u0438\u0435 \u0443\u0442\u043e\u0447\u043d\u044f\u0439\u0442\u0435</span>' : '<span style="color:#777;font-size:12px">● \u041f\u043e\u0434 \u0437\u0430\u043a\u0430\u0437</span>');
+    var totalHtml = priceNum ? '<div id="modal-total-price" style="font-size:14px;color:#777;margin-top:4px;border-top:1px solid #ddd;padding-top:6px">\u0418\u0442\u043e\u0433\u043e: <span style="color:#a87900;font-weight:700">' + priceNum.toLocaleString('ru') + ' ₽</span></div>' : '';
+    var actionsHtml = priceNum ? '<div class="qty-control"><button class="qty-btn" onclick="changeQty(-1,' + priceNum + ')">−</button><input type="text" class="qty-input" id="qty-input" value="1" readonly><button class="qty-btn" onclick="changeQty(1,' + priceNum + ')">+</button></div><button class="btn btn-primary modal-buy-btn" onclick="addToCartFromModal(' + p.id + ')">\u0412 \u043a\u043e\u0440\u0437\u0438\u043d\u0443</button>' : '<button type="button" class="btn btn-primary modal-buy-btn" id="modal-quote-btn">\u0423\u0442\u043e\u0447\u043d\u0438\u0442\u044c \u0446\u0435\u043d\u0443</button>';
+    wrap.innerHTML = '<div class="modal-card-layout"><div class="modal-image-wrap">' + badgeHtml + '<img src="' + escapeHtml(img) + '" alt="' + escapeHtml(p.name) + '" loading="lazy" onerror="imgErr(this)"></div><div class="modal-info-wrap"><div style="display:flex;justify-content:space-between;align-items:flex-start"><div class="modal-title">' + escapeHtml(p.name) + '</div><div>' + stockHtml + '</div></div><div class="modal-specs">\u041f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0438\u0442\u0435\u043b\u044c: <span>' + escapeHtml(p.brand) + '</span><br>\u041d\u0430\u0437\u043d\u0430\u0447\u0435\u043d\u0438\u0435: <span>' + escapeHtml(p.desc) + '</span><br>\u0422\u0438\u043f\u043e\u0440\u0430\u0437\u043c\u0435\u0440: <span>' + escapeHtml(p.size || (p.width + '/' + p.diam)) + (p.details ? ' · ' + escapeHtml(p.details) : '') + '</span></div><div class="modal-price-block">' + priceHtml + totalHtml + '</div><div class="modal-actions">' + actionsHtml + '</div><div class="modal-delivery-note">\u0423\u0442\u043e\u0447\u043d\u0438\u0442\u0435 \u0434\u043e\u0441\u0442\u0430\u0432\u043a\u0443 \u0438 \u043d\u0430\u043b\u0438\u0447\u0438\u0435: <span>+7 (495) 661-91-77</span></div></div></div>';
+    var quoteButton = wrap.querySelector('#modal-quote-btn');
+    if (quoteButton) quoteButton.addEventListener('click', function() { openModal(p.name, (p.size || '') + (p.details ? ' · ' + p.details : '')); });
     document.getElementById('modal-overlay').classList.add('open');
     document.body.style.overflow = 'hidden';
   }
@@ -4946,3 +4873,4 @@
 </script>
 </body>
 </html>
+

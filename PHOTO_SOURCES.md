@@ -22,3 +22,15 @@
 - Грузовые шины Tyrex ALL STEEL Я-467 — 186×325 px
 - Грузовые шины Normaks ND768 — 212×312 px
 - Легкогрузовые шины Triangle TR646 — 253×394 px
+
+## Truck disks
+
+Four disk product pages were found on ishina77.ru. The three Normaks pages use the same source image binary; the project stores it once and points all three matching cards at that file. Asterro has its own product photo.
+
+- Normaks 10/335 ET175 — 9/R22.5; price on request.
+- Normaks 10/335/281 ET120 — 11.75/R22.5; price on request.
+- Asterro 6/170 ET106 d-130 — 5.5/R16; 4,200 RUB.
+- Normaks 10/335/281 ET0 — 11.75/R22.5; price on request.
+
+Exact pages, image source URLs, local paths and source dimensions are listed in `image-manifest.json`.
+

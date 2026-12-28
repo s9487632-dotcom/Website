@@ -1103,5 +1103,58 @@
       686
     ],
     "rights": "user confirmed permission; original photo from the matching ishina77.ru product card"
+  },
+  {
+    "id": 86,
+    "model": "Грузовой диск Normaks 10/335 ET175",
+    "category": "discs",
+    "image": "assets/images/discs/normaks-10-335.webp",
+    "source_page": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335-et175.html",
+    "photo_source": "https://ishina77.ru/files/45/46/721753c95f1911eb8319000c292318e8_721753ca5f1911eb8319000c292318e8_1.jpg",
+    "source_dimensions": [
+      300,
+      306
+    ],
+    "rights": "User confirmed permission; image is from the matching ishina77.ru product card."
+  },
+  {
+    "id": 87,
+    "model": "Грузовой диск Normaks 10/335/281 ET120",
+    "category": "discs",
+    "image": "assets/images/discs/normaks-10-335.webp",
+    "source_page": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335281-et120.html",
+    "photo_source": "https://ishina77.ru/files/45/46/721753c95f1911eb8319000c292318e8_721753ca5f1911eb8319000c292318e8_0.jpg",
+    "source_dimensions": [
+      300,
+      306
+    ],
+    "rights": "User confirmed permission; image is from the matching ishina77.ru product card."
+  },
+  {
+    "id": 88,
+    "model": "Грузовой диск Asterro 6/170 ET106 d-130",
+    "category": "discs",
+    "image": "assets/images/discs/asterro-6-170.webp",
+    "source_page": "https://ishina77.ru/catalog/gruzovye-diski/asterro/6170-et106-d-130.html",
+    "photo_source": "https://ishina77.ru/files/65/65/555.jpg",
+    "source_dimensions": [
+      348,
+      373
+    ],
+    "rights": "User confirmed permission; image is from the matching ishina77.ru product card."
+  },
+  {
+    "id": 89,
+    "model": "Грузовой диск Normaks 10/335/281 ET0",
+    "category": "discs",
+    "image": "assets/images/discs/normaks-10-335.webp",
+    "source_page": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335281-et0.html",
+    "photo_source": "https://ishina77.ru/files/45/46/721753c95f1911eb8319000c292318e8_721753ca5f1911eb8319000c292318e8.jpg",
+    "source_dimensions": [
+      300,
+      306
+    ],
+    "rights": "User confirmed permission; image is from the matching ishina77.ru product card."
   }
 ]
+

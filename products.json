@@ -1698,5 +1698,70 @@
       484,
       686
     ]
+  },
+  {
+    "id": 86,
+    "name": "Грузовой диск Normaks 10/335 ET175",
+    "desc": "Грузовой диск",
+    "price_old": null,
+    "price_new": "Цена по запросу",
+    "cat": "discs",
+    "width": "9",
+    "diam": "22.5",
+    "brand": "Normaks",
+    "stock": "unknown",
+    "img": "assets/images/discs/normaks-10-335.webp",
+    "size": "9/R22.5",
+    "details": "ET175",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335-et175.html"
+  },
+  {
+    "id": 87,
+    "name": "Грузовой диск Normaks 10/335/281 ET120",
+    "desc": "Грузовой диск",
+    "price_old": null,
+    "price_new": "Цена по запросу",
+    "cat": "discs",
+    "width": "11.75",
+    "diam": "22.5",
+    "brand": "Normaks",
+    "stock": "unknown",
+    "img": "assets/images/discs/normaks-10-335.webp",
+    "size": "11.75/R22.5",
+    "details": "ET120",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335281-et120.html"
+  },
+  {
+    "id": 88,
+    "name": "Грузовой диск Asterro 6/170 ET106 d-130",
+    "desc": "Грузовой диск",
+    "price_old": null,
+    "price_new": "4 200",
+    "cat": "discs",
+    "width": "5.5",
+    "diam": "16",
+    "brand": "Asterro",
+    "stock": "unknown",
+    "img": "assets/images/discs/asterro-6-170.webp",
+    "size": "5.5/R16",
+    "details": "ET106 · d-130",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-diski/asterro/6170-et106-d-130.html"
+  },
+  {
+    "id": 89,
+    "name": "Грузовой диск Normaks 10/335/281 ET0",
+    "desc": "Грузовой диск",
+    "price_old": null,
+    "price_new": "Цена по запросу",
+    "cat": "discs",
+    "width": "11.75",
+    "diam": "22.5",
+    "brand": "Normaks",
+    "stock": "unknown",
+    "img": "assets/images/discs/normaks-10-335.webp",
+    "size": "11.75/R22.5",
+    "details": "ET0",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-diski/normaks/10335281-et0.html"
   }
 ]
+
