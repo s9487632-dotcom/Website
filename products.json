@@ -1,0 +1,1702 @@
+[
+  {
+    "id": 1,
+    "name": "Грузовые шины Normaks SUPER STEER",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "24 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-001.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/super-steer.html",
+    "photo_source": "https://ishina77.ru/files/31/30/normaks_super_steer_rulevaya.jpg",
+    "source_dimensions": [
+      176,
+      300
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Грузовые шины Normaks SMART STEER",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "24 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-002.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/smart-steer.html",
+    "photo_source": "https://ishina77.ru/files/31/30/normaks_smart_steer_rulevaya.jpg",
+    "source_dimensions": [
+      157,
+      300
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Грузовые шины Normaks ND103",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "22 300",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-003.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd103-2.html",
+    "photo_source": "https://ishina77.ru/files/31/30/2k23.jpg",
+    "source_dimensions": [
+      464,
+      1000
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Грузовые шины Normaks ND102",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "23 900",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-004.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd102.html",
+    "photo_source": "https://ishina77.ru/files/31/30/7kx37x800p1nrkp229yxkj8z9nfunmoy.jpg",
+    "source_dimensions": [
+      387,
+      680
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Грузовые шины Normaks HEAVY DUTY",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "30 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-005.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/heavy-duty.html",
+    "photo_source": "https://ishina77.ru/files/31/30/00011125.jpg",
+    "source_dimensions": [
+      268,
+      425
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Грузовые шины Normaks HARD ROCK OTR",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "32 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-006.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/hard-rock-otr.html",
+    "photo_source": "https://ishina77.ru/files/31/30/ytewxekbnm0vezc6b2u4z17afxj5c8qu_0.jpeg",
+    "source_dimensions": [
+      579,
+      896
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Грузовые шины Normaks HARD ROCK",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "",
+    "image_rights": "user confirmed permission; original catalog reuses an identical photo from another model; no image assigned to avoid an incorrect duplicate",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/hard-rock.html",
+    "photo_source": "https://ishina77.ru/files/31/30/ytewxekbnm0vezc6b2u4z17afxj5c8qu.jpeg",
+    "source_dimensions": [
+      579,
+      896
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Грузовые шины GOODRIDE MultiAp Z1",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "27 200",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-008.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/multiap-z1.html",
+    "photo_source": "https://ishina77.ru/files/60/60/goodride_multiap_z1_400.jpg",
+    "source_dimensions": [
+      248,
+      400
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Грузовые шины Normaks ND202",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "22 800",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-009.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd202.html",
+    "photo_source": "https://ishina77.ru/files/31/30/8yw69w461zw94jhwgikfol93k9scswc6.jpg",
+    "source_dimensions": [
+      236,
+      400
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Грузовые шины GOODRIDE MultiAP T1",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "35 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-010.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/multiap-t1.html",
+    "photo_source": "https://ishina77.ru/files/60/60/655a41c18e768_Goodride_MultiAP_T1.jpg",
+    "source_dimensions": [
+      714,
+      1000
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Грузовые шины HANKONG AR980",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "26 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-011.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/ar980.html",
+    "photo_source": "https://ishina77.ru/files/72/72/926ixmykmiksxgsmiv8a7h8xlf342j74.jpg",
+    "source_dimensions": [
+      346,
+      500
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Грузовые шины Normaks NT106",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "25 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-012.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nt106.html",
+    "photo_source": "https://ishina77.ru/files/31/30/NT106.jpg",
+    "source_dimensions": [
+      616,
+      938
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Грузовые шины GOODRIDE IceTrac N2 (ND783)",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "29 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-013.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/icetrac-n2-nd783.html",
+    "photo_source": "https://ishina77.ru/files/60/60/goodride_nd783_400.jpg",
+    "source_dimensions": [
+      250,
+      400
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Грузовые шины Blackhawk BFR65",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-014.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr65.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr65_400.jpg",
+    "source_dimensions": [
+      213,
+      400
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Грузовые шины Fortune FDM215",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "31 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-015.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fdm215.html",
+    "photo_source": "https://ishina77.ru/files/78/78/34f324.jpg",
+    "source_dimensions": [
+      323,
+      456
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Грузовые шины HANKONG TT603",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "29 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-016.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tt603.html",
+    "photo_source": "https://ishina77.ru/files/72/72/38565_R22_5_HANKONG_TT603_164K_20PR__pritsep__Avtoshina.jpeg",
+    "source_dimensions": [
+      562,
+      1000
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Грузовые шины Normaks ND108",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-017.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd108.html",
+    "photo_source": "https://ishina77.ru/files/31/30/7f16b616a718efb604691f1292943f72_0.jpg",
+    "source_dimensions": [
+      408,
+      700
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Грузовые шины GOODRIDE AD153",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "25 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-018.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/ad153.html",
+    "photo_source": "https://ishina77.ru/files/60/60/goodride_ad153_400.jpg",
+    "source_dimensions": [
+      207,
+      400
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Грузовые шины Blackhawk BFR55",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "33 700",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-019.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr55.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr55_400.jpg",
+    "source_dimensions": [
+      210,
+      400
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Грузовые шины Fortune RegioDrive 01",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "27 300",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-020.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/regiodrive-01.html",
+    "photo_source": "https://ishina77.ru/files/78/78/g3q7sxxz4dmsmrcjb87gsn1t228a7zmj.jpg",
+    "source_dimensions": [
+      422,
+      546
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Грузовые шины HANKONG TX331",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "28 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-021.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tx331.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_TX331_156150L_20PR__zad__Avtoshina.jpeg",
+    "source_dimensions": [
+      562,
+      1000
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Грузовые шины Normaks ND918",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "",
+    "image_rights": "user confirmed permission; original catalog reuses an identical photo from another model; no image assigned to avoid an incorrect duplicate",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd918.html",
+    "photo_source": "https://ishina77.ru/files/31/30/7f16b616a718efb604691f1292943f72.jpg",
+    "source_dimensions": [
+      408,
+      700
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Грузовые шины SIMPECO Praktik T2",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "30 800",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-023.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-t2.html",
+    "photo_source": "https://ishina77.ru/files/59/59/simpeco_praktik_t2_400.jpg",
+    "source_dimensions": [
+      251,
+      399
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Грузовые шины Blackhawk BFR1",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "35 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-024.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bfr1.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bfr1_400.jpg",
+    "source_dimensions": [
+      248,
+      400
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Грузовые шины Fortune FAR602",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "21 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-025.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/far602.html",
+    "photo_source": "https://ishina77.ru/files/78/78/fortune__far602_400.jpg",
+    "source_dimensions": [
+      295,
+      425
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Грузовые шины HANKONG LX908",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "28 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-026.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/lx908.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_LX908_156150L_20PR__zad__Avtoshina.jpeg",
+    "source_dimensions": [
+      562,
+      1000
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Грузовые шины Кама Forza Mix A",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "21 400",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-027.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-mix-a.html",
+    "photo_source": "https://ishina77.ru/files/26/25/253523ktsu.jpg",
+    "source_dimensions": [
+      280,
+      421
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Грузовые шины GOODRIDE CM986",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "15 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-028.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/cm986.html",
+    "photo_source": "https://ishina77.ru/files/60/60/Grzovaya_shina_Goodride_CM986.jpg",
+    "source_dimensions": [
+      325,
+      550
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Грузовые шины Normaks NT022",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "25 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-029.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nt022.html",
+    "photo_source": "https://ishina77.ru/files/31/30/0740740740.jpg",
+    "source_dimensions": [
+      164,
+      312
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Грузовые шины AUSTONE ADM207",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "28 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-030.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/adm207.html",
+    "photo_source": "https://ishina77.ru/files/77/77/austone_adm207_400.jpg",
+    "source_dimensions": [
+      277,
+      400
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Грузовые шины Blackhawk BDO89",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "34 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-031.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bdo89.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bdo89_500.jpg",
+    "source_dimensions": [
+      263,
+      500
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Грузовые шины Fortune FAR611",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "34 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-032.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/far611.html",
+    "photo_source": "https://ishina77.ru/files/78/78/qh47ydamgg7a29fz61wvj680z05ja1mr.jpg",
+    "source_dimensions": [
+      464,
+      582
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Грузовые шины HANKONG TMD30",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "27 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-033.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/tmd30.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_TMD30_154150_M_20PR_rul__Avtoshina.jpeg",
+    "source_dimensions": [
+      562,
+      1000
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Грузовые шины Kpatos KTR59",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "28 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-034.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kpatos/ktr59.html",
+    "photo_source": "https://ishina77.ru/files/68/68/q3.jpg",
+    "source_dimensions": [
+      294,
+      423
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Грузовые шины SIMPECO Praktik C",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "27 200",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-035.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-c.html",
+    "photo_source": "https://ishina77.ru/files/59/59/32423.jpg",
+    "source_dimensions": [
+      334,
+      526
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Грузовые шины Кама Forza OR A",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "26 300",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-036.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-or-a.html",
+    "photo_source": "https://ishina77.ru/files/26/25/121231234.jpg",
+    "source_dimensions": [
+      270,
+      423
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Грузовые шины GOODRIDE CR960A",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "25 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-037.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/cr960a.html",
+    "photo_source": "https://ishina77.ru/files/60/60/23r.jpg",
+    "source_dimensions": [
+      290,
+      420
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Грузовые шины Normaks TF907",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "27 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-038.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/tf907.html",
+    "photo_source": "https://ishina77.ru/files/31/30/normaks_tf907_rulevaya.jpg",
+    "source_dimensions": [
+      173,
+      300
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Грузовые шины Blackhawk BDR78",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "14 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-039.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bdr78.html",
+    "photo_source": "https://ishina77.ru/files/80/80/blackhawk_bdr78_400.jpg",
+    "source_dimensions": [
+      222,
+      400
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Грузовые шины Fortune FTH135",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "31 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-040.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fth135.html",
+    "photo_source": "https://ishina77.ru/files/78/78/235fs.jpg",
+    "source_dimensions": [
+      327,
+      435
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Грузовые шины AUSTONE ATH135",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "31 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-041.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/ath135.html",
+    "photo_source": "https://ishina77.ru/files/77/77/Gruzovaya_shina_Austone_ATH135.jpg",
+    "source_dimensions": [
+      326,
+      430
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Грузовые шины Кама Forza REG S",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "23 100",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-042.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kama/forza-reg-s.html",
+    "photo_source": "https://ishina77.ru/files/26/25/hlkgjythrt.jpg",
+    "source_dimensions": [
+      270,
+      423
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Грузовые шины HANKONG LT628",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "27 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-043.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/lt628.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31580_R22_5_HANKONG_LT628_154150_M_20PR__rul___Avtoshina.jpeg",
+    "source_dimensions": [
+      562,
+      1000
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Грузовые шины AEOLUS Neo Allroads T2",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-044.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/aeolus/neo-allroads-t2.html",
+    "photo_source": "https://ishina77.ru/files/58/58/AEOLUS_NeoAllroadsT2.jpg",
+    "source_dimensions": [
+      320,
+      500
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Грузовые шины Kpatos KTL02",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "24 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-045.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/kpatos/ktl02.html",
+    "photo_source": "https://ishina77.ru/files/68/68/2346.jpg",
+    "source_dimensions": [
+      274,
+      433
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Грузовые шины GOODRIDE MD777",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "33 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-046.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/goodride/md777.html",
+    "photo_source": "https://ishina77.ru/files/60/60/21312123.jpg",
+    "source_dimensions": [
+      343,
+      523
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Грузовые шины SIMPECO Praktik T1",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "34 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-047.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/simpeco/praktik-t1.html",
+    "photo_source": "https://ishina77.ru/files/59/59/Praktik_T1_777.jpg",
+    "source_dimensions": [
+      698,
+      1000
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Грузовые шины Firemax FM07",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-048.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/firemax/fm07.html",
+    "photo_source": "https://ishina77.ru/files/53/54/1fc5brh5xwknk7c9jmkmjfglunj2mvo5.jpg",
+    "source_dimensions": [
+      358,
+      528
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Грузовые шины Tyrex ALL STEEL Я-467",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "22 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-049.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/tyrex/all-steel-ya-467.html",
+    "photo_source": "https://ishina77.ru/files/38/37/52.jpg",
+    "source_dimensions": [
+      186,
+      325
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Грузовые шины Normaks ND768",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "23 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-050.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/normaks/nd768.html",
+    "photo_source": "https://ishina77.ru/files/31/30/3rf.jpg",
+    "source_dimensions": [
+      212,
+      312
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Грузовые шины Chaoyang CR976A",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "27 900",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-051.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/chaoyang/cr976a-3.html",
+    "photo_source": "https://ishina77.ru/files/84/84/chaoyang_cr976a_400.jpg",
+    "source_dimensions": [
+      217,
+      400
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Грузовые шины Tornado GL267D",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "24 800",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-052.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/tornado/gl267d-2.html",
+    "photo_source": "https://ishina77.ru/files/82/82/tornado_gl267d_400.jpg",
+    "source_dimensions": [
+      247,
+      400
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Грузовые шины LINGLONG KTD300",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "24 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-053.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/linglong/ktd300-2.html",
+    "photo_source": "https://ishina77.ru/files/81/81/linglong_ktd300_400.jpg",
+    "source_dimensions": [
+      264,
+      400
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Грузовые шины Blackhawk BAR26",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "12 400",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-054.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/blackhawk/bar26.html",
+    "photo_source": "https://ishina77.ru/files/80/80/3444.jpg",
+    "source_dimensions": [
+      610,
+      959
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Грузовые шины Hankook Smart Flex AH51",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "45 000",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-055.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankook/smart-flex-ah51.html",
+    "photo_source": "https://ishina77.ru/files/75/75/684025566418d_Hankook_Smart_Flex_AH51.jpg",
+    "source_dimensions": [
+      714,
+      1000
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Грузовые шины Fortune FDR606",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "24 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-056.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/fortune/fdr606.html",
+    "photo_source": "https://ishina77.ru/files/78/78/234235.jpg",
+    "source_dimensions": [
+      403,
+      528
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Грузовые шины AUSTONE AAR603",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "28 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-057.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/austone/aar603.html",
+    "photo_source": "https://ishina77.ru/files/77/77/Gruzovaya_shina_Austone_AAR603.jpg",
+    "source_dimensions": [
+      359,
+      500
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Грузовые шины XCENT EL969",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "22 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-058.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/xcent/el969.html",
+    "photo_source": "https://ishina77.ru/files/71/71/22353.jpg",
+    "source_dimensions": [
+      367,
+      500
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Грузовые шины HANKONG T931",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "27 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-059.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/hankong/t931.html",
+    "photo_source": "https://ishina77.ru/files/72/72/31570_R22_5_HANKONG_T931_152148M_16PR__zad__Avtoshina.jpeg",
+    "source_dimensions": [
+      562,
+      1000
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Грузовые шины Copartner CP585",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "32 500",
+    "cat": "truck",
+    "width": "",
+    "diam": "",
+    "brand": "Грузовые",
+    "stock": "order",
+    "img": "assets/images/tires/truck/truck-060.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/gruzovye-shiny/copartner/cp585.html",
+    "photo_source": "https://ishina77.ru/files/69/69/3fhfom7ytuqx5prjb273zhwspywbyfsq.jpg",
+    "source_dimensions": [
+      419,
+      646
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Легкогрузовые шины WestLake SL315",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "6 300",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-061.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/westlake/sl315.html",
+    "photo_source": "https://ishina77.ru/files/63/63/evefg.jpg",
+    "source_dimensions": [
+      369,
+      524
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Легкогрузовые шины MIRAGE MR-W300",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "7 500",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-062.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/mirage/mr-w300.html",
+    "photo_source": "https://ishina77.ru/files/67/67/232332423.jpg",
+    "source_dimensions": [
+      276,
+      432
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Легкогрузовые шины MIRAGE MR-W600",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "7 300",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-063.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/mirage/mr-w600.html",
+    "photo_source": "https://ishina77.ru/files/67/67/2345y554.jpg",
+    "source_dimensions": [
+      249,
+      411
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Легкогрузовые шины Satoya Cargo S",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "6 700",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-064.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/satoya/cargo-s.html",
+    "photo_source": "https://ishina77.ru/files/66/66/741717.jpg",
+    "source_dimensions": [
+      300,
+      415
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Легкогрузовые шины Landsail SNOW STAR",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "8 000",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-065.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/landsail/snow-star.html",
+    "photo_source": "https://ishina77.ru/files/64/64/3234223.jpg",
+    "source_dimensions": [
+      381,
+      527
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Легкогрузовые шины WestLake SW606",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-066.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/westlake/sw606.html",
+    "photo_source": "https://ishina77.ru/files/63/63/999988.jpg",
+    "source_dimensions": [
+      341,
+      495
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Легкогрузовые шины Triangle TR646",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "6 000",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-067.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/triangle/tr646.html",
+    "photo_source": "https://ishina77.ru/files/62/62/45555555.jpg",
+    "source_dimensions": [
+      253,
+      394
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Легкогрузовые шины Cordiant BUSINESS CA-2",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "6 950",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-068.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/cordiant/business-ca-2.html",
+    "photo_source": "https://ishina77.ru/files/61/61/4141.jpg",
+    "source_dimensions": [
+      482,
+      756
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Легкогрузовые шины Кама НК-131",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "light",
+    "width": "",
+    "diam": "",
+    "brand": "Легкогрузовые",
+    "stock": "order",
+    "img": "assets/images/tires/light-truck/light-truck-069.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/legkogruzovye-shiny/kama/nk-131.html",
+    "photo_source": "https://ishina77.ru/files/50/51/1696347_v01_b.jpg",
+    "source_dimensions": [
+      677,
+      900
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Спецшины Кама Я-275 А",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-070.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/ya-275-a.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__275__cam1.png",
+    "source_dimensions": [
+      468,
+      704
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Спецшины Кама ФД-14А",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-071.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/fd-14a.html",
+    "photo_source": "https://ishina77.ru/files/43/42/___14__cam1.png",
+    "source_dimensions": [
+      538,
+      682
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Спецшины Кама Ф-65",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-072.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/f-65.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__65_eam1.png",
+    "source_dimensions": [
+      522,
+      682
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Спецшины Кама Ф-35",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "6 18 900",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-073.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/f-35.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__35_cam1.png",
+    "source_dimensions": [
+      504,
+      692
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Спецшины Кама Ф-2А",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "8 44 800",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-074.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/f-2a.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__2__cam1.png",
+    "source_dimensions": [
+      504,
+      694
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Спецшины Кама НКФ-8",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-075.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/nkf-8.html",
+    "photo_source": "https://ishina77.ru/files/43/42/____8_cam1.png",
+    "source_dimensions": [
+      488,
+      712
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Спецшины Кама Л-225-1",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-076.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/l-225-1.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__225_1_cam1.png",
+    "source_dimensions": [
+      472,
+      686
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Спецшины Кама Л-163",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-077.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/l-163.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__163_cam1.png",
+    "source_dimensions": [
+      508,
+      690
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Спецшины Кама КФ-97-1",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-078.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/kf-97-1.html",
+    "photo_source": "https://ishina77.ru/files/43/42/___97_1_eam1.png",
+    "source_dimensions": [
+      518,
+      690
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Спецшины Кама Карат",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-079.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/karat.html",
+    "photo_source": "https://ishina77.ru/files/43/42/______cam1.png",
+    "source_dimensions": [
+      522,
+      708
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Спецшины Кама 422",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-080.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/422.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_AMA_422_cam1.png",
+    "source_dimensions": [
+      508,
+      742
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Спецшины Кама 421",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-081.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/421.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_____421_cam1.png",
+    "source_dimensions": [
+      496,
+      698
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Спецшины Кама 406",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-082.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/406.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_AMA_406_cam1.png",
+    "source_dimensions": [
+      506,
+      692
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Спецшины Кама 405",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-083.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/405.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_____405_cam1.png",
+    "source_dimensions": [
+      480,
+      682
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Спецшины Кама 404",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-084.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/404.html",
+    "photo_source": "https://ishina77.ru/files/43/42/_AMA_404_cam1.png",
+    "source_dimensions": [
+      502,
+      690
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Спецшины Кама В-103",
+    "desc": "Характеристики и наличие уточняйте у продавца",
+    "price_old": null,
+    "price_new": "",
+    "cat": "special",
+    "width": "",
+    "diam": "",
+    "brand": "Спецшины",
+    "stock": "order",
+    "img": "assets/images/tires/special/special-085.webp",
+    "image_rights": "user confirmed permission; original photo from the matching ishina77.ru product card",
+    "image_source": "https://ishina77.ru/catalog/spetsshiny/kama/v-103.html",
+    "photo_source": "https://ishina77.ru/files/43/42/__103_cam1.png",
+    "source_dimensions": [
+      484,
+      686
+    ]
+  }
+]
