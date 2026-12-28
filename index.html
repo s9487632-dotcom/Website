@@ -1490,9 +1490,14 @@
       gap: 22px;
       max-width: 1280px;
     }
+    .catalog-heading { grid-column: 1 / -1; margin: 0 0 -2px; }
+    .catalog-breadcrumb { margin-bottom: 8px; color: #777d84; font-size: 12px; }
+    .catalog-breadcrumb span { padding: 0 7px; color: #a0a5ab; }
+    .catalog-heading h1 { margin: 0; color: #24282d; font: 700 clamp(25px, 3vw, 32px)/1.2 var(--font-body); letter-spacing: -.035em; }
+    .catalog-heading p { margin-top: 6px; color: #73777d; font-size: 14px; }
     .filter-panel {
       grid-column: 1;
-      grid-row: 1;
+      grid-row: 2;
       position: sticky;
       top: 92px;
       display: flex;
@@ -1525,7 +1530,7 @@
     .brand-option:hover { background: #f5f6f7; color: #d62635; }
     .filter-btn { min-height: 38px; justify-content: center; padding: 8px 14px; }
 
-    #search-results { grid-column: 2; grid-row: 1; min-width: 0; scroll-margin-top: 88px; }
+    #search-results { grid-column: 2; grid-row: 2; min-width: 0; scroll-margin-top: 88px; }
     #search-results > .section-header { align-items: end; margin: 0 0 14px; padding: 0 0 12px; border-bottom: 1px solid #dfe2e5; }
     .section-title { color: #24282d; font: 700 25px/1.2 var(--font-body); text-transform: none; letter-spacing: -.025em; }
     .section-sub { color: #73777d; font-size: 13px; }
@@ -1727,6 +1732,11 @@
 
     <section id="search">
       <div class="container">
+        <div class="catalog-heading">
+          <div class="catalog-breadcrumb">Главная <span>/</span> Каталог шин</div>
+          <h1>Грузовые и легкогрузовые шины</h1>
+          <p>Подбор шин для коммерческого транспорта по размеру, бренду и наличию</p>
+        </div>
         <div class="filter-panel">
           <div class="filter-field"><div class="filter-label">Поиск</div><input type="text" id="global-search" class="filter-select" placeholder="Введите название или артикул..." oninput="applyFilter()" style="width:100%;"></div>
           <div class="filter-field"><div class="filter-label">Категория</div><select id="filter-category" class="filter-select" onchange="applyFilter()"><option value="">Все</option><option value="truck">Грузовые шины</option><option value="light">Легкогрузовые шины</option><option value="special">Спецшины</option><option value="discs">Грузовые диски</option></select></div>
@@ -1834,12 +1844,12 @@
               <span>Склады в Московской и Владимирской областях</span>
             </div>
             <div style="font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:0.16em; margin-bottom:16px; margin-top:-8px;">Самовывоз и доставка</div>
-            <h1 class="hero-title">
+            <h2 class="hero-title">
               Грузовые и<br>
               легкогрузовые шины<br>
               <span>в наличии на складах</span><br>
               Московской и Владимирской областей
-            </h1>
+            </h2>
             <p class="hero-subtitle">
               Подберём шины под ваш транспорт за 5–7 минут — предложим несколько вариантов по цене и наличию. Самовывоз доступен со складов и из розничного магазина после согласования с менеджером. Офис в Москве предназначен для консультаций и оформления заказов.
             </p>
